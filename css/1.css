@@ -1,0 +1,329 @@
+ * {
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+ }
+
+ .box {
+   background-color: rgb(19, 26, 68);
+   width: 100%;
+   min-height: 60px;
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   align-content: center;
+ }
+
+ .box .text {
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   align-content: center;
+   max-width: 900px;
+   text-align: center;
+ }
+
+ .box .text h6 {
+   color: white;
+   font-weight: 700;
+   line-height: 1.4;
+   font-size: clamp(0.875rem, 0.7vw + 0.8rem, 1.25rem);
+ }
+
+ /* 背景大图 */
+ .bg {
+   background-image: url(../素材/slider-shap.png);
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-position: 0 -53px;
+   background-color: palegreen;
+   width: 100%;
+   height: calc(54.6vw + 1rem);
+   position: relative;
+ }
+
+ .bg .big {
+   /* background-color: palegoldenrod; */
+   margin: 0 auto;
+   width: 94%;
+   /* width: 1100px; */
+   /* height: 250px; */
+   height: 15.333vw;
+   position: relative;
+   /* top: 225px; */
+   top: calc(6.5vw + 1rem);
+   text-align: center;
+ }
+
+ .bg .big h5 {
+   position: relative;
+   text-align: center;
+   font-size: calc(0.8vw + 1rem);
+   color: rgb(21, 26, 66);
+ }
+
+ .bg .big .bigText,
+ .bg .big .bigText2 {
+   position: relative;
+   top: calc(-1.2vw + 1rem);
+   /* background-color: palegoldenrod; */
+   text-align: center;
+   /* font-size: 80px; */
+   font-size: calc(3.96vw + 1rem);
+   font-weight: 700;
+   color: rgb(69, 105, 255);
+ }
+
+ .bg .big .bigText2 {
+   position: relative;
+   top: calc(-2.6vw + 1rem);
+ }
+
+ .bg .big .bigText span {
+   color: rgb(21, 26, 66);
+ }
+
+ .bg .big .bigText2 {
+   color: rgb(21, 26, 66);
+ }
+
+ /* 盒子图片 */
+ .bg .img-box {
+   position: relative;
+   /* top: 242px; */
+   top: calc(4.9vw + 1rem);
+   background-color: rgb(21, 26, 66);
+   border-radius: 30px 30px 0 0;
+   height: 30vw;
+   width: 63vw;
+   /* width: 100%; */
+   background-image: url(../素材/text-result.png);
+   background-size: contain;
+   background-repeat: no-repeat;
+   margin: 0 auto;
+ }
+
+
+ /* 循环滚动文字 */
+ .marquee-container {
+   /* background-color: palevioletred; */
+   height: calc(8vw + 1rem);
+   width: 64%;
+   margin: 0 auto;
+   position: relative;
+   top: calc(4.5vw + 1rem);
+   font-size: 3.5vw;
+   font-weight: bold;
+ }
+
+ .marquee-container .marquee-box {
+   overflow: hidden;
+   position: relative;
+   display: flex;
+   align-items: center;
+   margin-bottom: 30px;
+   /* background-color: paleturquoise; */
+   height: 155px;
+   line-height: 155px;
+ }
+
+ .marquee-container .marquee-box .marquee-content {
+   position: absolute;
+   /* background-color: peru; */
+   white-space: nowrap;
+   display: flex;
+   animation: marquee 50s linear infinite;
+
+ }
+
+ /* 空心字体 */
+ .marquee-container .marquee-box .marquee-content .marquee-item {
+   text-shadow: 0 0 1px rgb(21, 26, 66), 0 0 1px rgb(21, 26, 66), 0 0 1px rgb(21, 26, 66), 0 0 1px rgb(21, 26, 66), 0 0 1px rgb(21, 26, 66), 0 0 1px rgb(21, 26, 66);
+   color: white;
+ }
+
+ /* ! */
+ @keyframes marquee {
+   0% {
+     transform: translateX(0);
+   }
+
+   100% {
+     transform: translateX(-50%);
+   }
+ }
+
+
+
+
+
+
+
+ /* 第二部分 */
+ .two {
+   /* background-color: paleturquoise; */
+   background-color: white;
+   height: 200px;
+   position: relative;
+   height: 900px;
+ }
+
+ .two .title2 {
+   /* background-color: palegoldenrod; */
+   text-align: center;
+   font-weight: 700;
+   position: relative;
+   top: 150px;
+ }
+
+ .two .title2 .smallText {
+   /* background-color: palegreen; */
+   color: rgb(69, 105, 255);
+   font-size: 16px;
+ }
+
+ .two .title2 .bigText {
+   color: rgb(19, 26, 68);
+   font-size: 50px;
+ }
+
+ .two .title2 .bigText span {
+   color: rgb(69, 105, 255);
+ }
+
+ /* 盒子滑动效果 */
+ .two .slider {
+   /* background-color: rgb(210, 178, 189); */
+   margin-left: 50px;
+   margin-right: 50px;
+   height: 490px;
+   display: flex;
+   justify-content: space-around;
+   flex-direction: row;
+   position: relative;
+   top: 235px;
+   overflow: hidden;
+ }
+
+ /* 盒子内容 */
+ .icon {
+   width: 75px;
+   height: 75px;
+   background-color: rgb(69, 105, 255);
+   border-radius: 2px;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-content: center;
+   margin: 0 auto;
+   margin-top: 60px;
+   /* position: relative; */
+ }
+
+ .icon .img {
+   display: flex;
+   align-content: center;
+   justify-content: center;
+ }
+
+ .icon img {
+   /* margin-top: 20px; */
+   width: 40px;
+   height: 40px;
+   /* background-color: rgb(1, 19, 49); */
+   /* position: absolute; */
+   /* top: 20px; */
+ }
+
+ .box-title {
+   text-align: center;
+   font-weight: 700;
+   font-size: 28px;
+   margin-top: 30px;
+   color: rgb(21, 26, 66);
+ }
+
+ .box-content {
+   width: 300px;
+   text-align: center;
+   /* background-color: palevioletred; */
+   margin: 0 auto;
+   margin-top: 30px;
+   font-size: 17px;
+   color: #272727;
+ }
+
+ .box-href {
+   width: 50px;
+   height: 50px;
+   /* background-color: rgb(176, 13, 40); */
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-content: center;
+   margin: 0 auto;
+   margin-top: 30px;
+ }
+
+ .box-href .jiantou {
+   /* background-color: plum; */
+   display: flex;
+   align-content: center;
+   justify-content: center;
+ }
+
+ .box-href .jiantou img {
+   width: 20px;
+   height: 20px;
+ }
+
+
+
+ /* 2 */
+ .slider-container {
+   /* background-color: palegreen; */
+   height: 490px;
+   padding: 20px 0;
+   display: flex;
+   justify-content: center;
+   align-content: center;
+   overflow-x: auto;
+   scroll-snap-type: x mandatory;
+   scrollbar-width: none;
+   -webkit-overflow-scrolling: touch;
+ }
+
+ .slider-track {
+   /* background-color: papayawhip; */
+   display: flex;
+   justify-content: space-around;
+   align-content: space-between;
+   cursor: grab;
+   overflow-x: auto;
+   scroll-snap-type: x mandatory;
+   scrollbar-width: none;
+   -webkit-overflow-scrolling: touch;
+
+
+ }
+
+ .slider-track::-webkit-scrollbar {
+   display: none;
+ }
+
+ .slider-item {
+   background-color: rgb(255, 255, 255);
+   scroll-snap-align: start;
+   display: flex;
+   flex-direction: column;
+   justify-content: flex-start;
+   align-content: center;
+   flex-shrink: 0;
+   width: 380px;
+   border-radius: 3px;
+   overflow: hidden;
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+   margin: 15px;
+   box-shadow: 0 0 12px rgba(21, 26, 66, .1);
+
+ }

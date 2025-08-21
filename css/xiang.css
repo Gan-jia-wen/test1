@@ -1,0 +1,117 @@
+ /* 响应式页面 */
+ @media screen and (max-width:768px) {
+
+   /* 第一部分 */
+   /* .bg {
+     height: 787px;
+     background-size: cover;
+     background-repeat: no-repeat;
+     background-position: center;
+   } */
+
+   /* 第一部分文字 */
+   /* .bg .big {
+     width: 550px;
+     height: 250px;
+     position: relative;
+     top: 195px;
+   } */
+
+   /* .bg .big h5 {
+     width: 400px;
+     font-size: 28px;
+     position: relative;
+     left: 80px;
+     font-weight: 400;
+   } */
+
+   /* .bg .big .bigText,
+   .bg .big .bigText2 {
+     margin-top: 10px;
+     margin-bottom: 10px;
+     text-align: center;
+     font-size: 33px;
+   } */
+
+   .bg {
+     background-color: palegreen;
+     width: 100%;
+     height: calc(84.3vw + 1rem);
+     background-size: cover;
+     background-position: 0 0;
+   }
+
+   /* 循环滚动文字 */
+   .marquee-container {
+     /* width: 550px;
+     top: 150px; */
+     font-size: 7vw;
+     width: 90%;
+     top: calc(10.8vw + 1rem);
+   }
+
+   /* 盒子图片 */
+   .bg .img-box {
+     position: relative;
+     /* top: 160px; */
+     top: calc(25vw + 1rem);
+     width: 90%;
+     height: 90%;
+     background-size: contain;
+   }
+
+   /* 第二部分 */
+
+
+   .two .title2 .smallText {
+     /* background-color: palegreen; */
+     color: rgb(69, 105, 255);
+     font-size: 28px;
+     font-weight: 400;
+   }
+
+   .two .title2 .bigText {
+     color: rgb(19, 26, 68);
+     font-size: 33px;
+   }
+
+   .two .title2 .bigText span {
+     color: rgb(69, 105, 255);
+   }
+
+   /* 盒子滑动效果-纵向 */
+
+   .two .slider {
+     /* background-color: rgb(210, 178, 189); */
+
+     display: flex;
+     justify-content: space-around;
+     flex-direction: column;
+
+     overflow: visible;
+   }
+
+   .slider-container {
+     /* background-color: palegreen; */
+     padding: 20px 0;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-content: center;
+   }
+
+   .slider-track {
+     /* background-color: papayawhip; */
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-content: space-between;
+     overflow-y: auto;
+     scroll-snap-type: y mandatory;
+   }
+
+   .slider-item {
+     width: 480px;
+     translate: 0 804px;
+   }
+ }

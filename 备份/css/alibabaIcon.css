@@ -1,0 +1,31 @@
+@font-face {
+  font-family: "iconfont";
+  /* Project id 5000419 */
+  src: url('//at.alicdn.com/t/c/font_5000419_viuxxwwoq9d.woff2?t=1755312026540') format('woff2'),
+    url('//at.alicdn.com/t/c/font_5000419_viuxxwwoq9d.woff?t=1755312026540') format('woff'),
+    url('//at.alicdn.com/t/c/font_5000419_viuxxwwoq9d.ttf?t=1755312026540') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-bianjiwenjian:before {
+  content: "\e600";
+}
+
+.icon-huojian:before {
+  content: "\e612";
+}
+
+.icon-jinbi:before {
+  content: "\e7b3";
+}
+
+.icon-wangluo:before {
+  content: "\e601";
+}
